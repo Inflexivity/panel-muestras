@@ -1,0 +1,16 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+.vscode/
+pubspec.lock
+# Carpetas de plataforma: se generan con `flutter create .`
+android/
+ios/
+web/
+windows/
+macos/
+linux/

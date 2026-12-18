@@ -1,0 +1,23 @@
+name: panel_muestras
+description: Panel web y de escritorio para consultar las muestras del laboratorio.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  http: ^1.2.2
+  # Versión fija: la API de títulos cambió en 0.70.
+  fl_chart: 0.69.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
